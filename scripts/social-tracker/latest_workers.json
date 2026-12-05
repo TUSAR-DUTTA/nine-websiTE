@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T08:02:29.663Z",
+  "lastUpdated": "2026-12-05T04:58:14.898Z",
   "workers": [
     {
       "twitterHandle": "NineDcat",
@@ -8,8 +8,8 @@
       "bagWorkerScore": 24.8,
       "postsCount": 10,
       "activeDays": 3,
-      "topPostImpressions": 380,
-      "totalImpressions": 1271,
+      "topPostImpressions": 382,
+      "totalImpressions": 1282,
       "totalLikes": 0,
       "totalRetweets": 0,
       "consistencyScore": 60,
@@ -28,7 +28,7 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 380,
+          "impressions": 382,
           "postedAt": "2026-09-24T17:44:07.000Z"
         },
         {
@@ -38,7 +38,7 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 52,
+          "impressions": 53,
           "postedAt": "2026-09-26T11:37:01.000Z"
         },
         {
@@ -48,7 +48,7 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 61,
+          "impressions": 62,
           "postedAt": "2026-09-25T20:22:36.000Z"
         },
         {
@@ -58,7 +58,7 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 136,
+          "impressions": 137,
           "postedAt": "2026-09-25T15:08:17.000Z"
         },
         {
@@ -68,7 +68,7 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 139,
+          "impressions": 140,
           "postedAt": "2026-09-25T08:08:29.000Z"
         }
       ],
@@ -78,11 +78,11 @@
       "twitterHandle": "TheTokenXpress",
       "displayName": "The Token Xpress ",
       "avatarUrl": "https://pbs.twimg.com/profile_images/1818313639389995008/hryUvbMd_normal.jpg",
-      "bagWorkerScore": 14.1,
+      "bagWorkerScore": 14.2,
       "postsCount": 4,
       "activeDays": 2,
-      "topPostImpressions": 23,
-      "totalImpressions": 73,
+      "topPostImpressions": 24,
+      "totalImpressions": 77,
       "totalLikes": 0,
       "totalRetweets": 0,
       "consistencyScore": 32,
@@ -101,7 +101,7 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 18,
+          "impressions": 19,
           "postedAt": "2026-09-25T16:10:53.000Z"
         },
         {
@@ -111,7 +111,7 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 14,
+          "impressions": 15,
           "postedAt": "2026-09-25T12:49:36.000Z"
         },
         {
@@ -121,7 +121,7 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 18,
+          "impressions": 19,
           "postedAt": "2026-09-24T19:29:25.000Z"
         },
         {
@@ -131,107 +131,21 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 23,
+          "impressions": 24,
           "postedAt": "2026-09-24T19:02:42.000Z"
         }
       ],
       "rank": 2
     },
     {
-      "twitterHandle": "BscKOLScanner",
-      "displayName": "bsc kol scanner",
-      "avatarUrl": "https://pbs.twimg.com/profile_images/1981437187695484928/t0qnnEJ6_normal.jpg",
-      "bagWorkerScore": 12.5,
-      "postsCount": 1,
-      "activeDays": 1,
-      "topPostImpressions": 118,
-      "totalImpressions": 118,
-      "totalLikes": 0,
-      "totalRetweets": 0,
-      "consistencyScore": 13,
-      "customTitle": "🐈 BAG WORKER",
-      "latestPostQuote": "\" PUMP MIGRATION SPOTTED\n\n\n$NINE\n — Nine Vicious\n\n Liq: $33.78 |  Holders: 21\n\nCTO:  | DEX:  | Burn: \n\n Top10: 99.1% | Rug: 0%\n\nCA: D1t2LmJJT\"",
-      "achievements": [
-        "$NINE BAG WORKER",
-        "NINE THE CAT WARRIOR",
-        "TIMELINE SUPPORTER"
-      ],
-      "recentTweets": [
-        {
-          "tweetId": "2127663021971411325",
-          "text": " PUMP MIGRATION SPOTTED\n\n\n$NINE\n — Nine Vicious\n\n Liq: $33.78 |  Holders: 21\n\nCTO:  | DEX:  | Burn: \n\n Top10: 99.1% | Rug: 0%\n\nCA: D1t2LmJJTCT6gM4eRoNbWL9CMJkVe54sZi9RdGFupump\n\n Chart & Trade:",
-          "url": "https://x.com/BscKOLScanner/status/2127663021971411325",
-          "likes": 0,
-          "retweets": 0,
-          "replies": 0,
-          "impressions": 118,
-          "postedAt": "2026-12-01T07:16:09.000Z"
-        }
-      ],
-      "rank": 3
-    },
-    {
-      "twitterHandle": "tommy_GV1",
-      "displayName": "Tommy Crypto",
-      "avatarUrl": "https://pbs.twimg.com/profile_images/2092101383327559680/9v_XI7sA_normal.jpg",
-      "bagWorkerScore": 12,
-      "postsCount": 3,
-      "activeDays": 1,
-      "topPostImpressions": 39,
-      "totalImpressions": 90,
-      "totalLikes": 0,
-      "totalRetweets": 0,
-      "consistencyScore": 19,
-      "customTitle": "🐈 BAG WORKER",
-      "latestPostQuote": "\"Feel free to send a DM \"",
-      "achievements": [
-        "$NINE BAG WORKER",
-        "NINE THE CAT WARRIOR",
-        "TIMELINE SUPPORTER"
-      ],
-      "recentTweets": [
-        {
-          "tweetId": "2103507860038779354",
-          "text": "Feel free to send a DM ",
-          "url": "https://x.com/tommy_GV1/status/2103507860038779354",
-          "likes": 0,
-          "retweets": 0,
-          "replies": 0,
-          "impressions": 39,
-          "postedAt": "2026-09-25T15:32:09.000Z"
-        },
-        {
-          "tweetId": "2103482009695945030",
-          "text": "Waiting for your DM friend ",
-          "url": "https://x.com/tommy_GV1/status/2103482009695945030",
-          "likes": 0,
-          "retweets": 0,
-          "replies": 0,
-          "impressions": 38,
-          "postedAt": "2026-09-25T13:49:26.000Z"
-        },
-        {
-          "tweetId": "2103481985285144909",
-          "text": "Great project follow back let's chat ",
-          "url": "https://x.com/tommy_GV1/status/2103481985285144909",
-          "likes": 0,
-          "retweets": 0,
-          "replies": 0,
-          "impressions": 13,
-          "postedAt": "2026-09-25T13:49:20.000Z"
-        }
-      ],
-      "rank": 4
-    },
-    {
       "twitterHandle": "_Niss0",
       "displayName": "THE CRYPTO DEV",
       "avatarUrl": "https://pbs.twimg.com/profile_images/1985693502559092736/7g3FdWy-_normal.jpg",
-      "bagWorkerScore": 12,
+      "bagWorkerScore": 12.1,
       "postsCount": 2,
       "activeDays": 1,
-      "topPostImpressions": 61,
-      "totalImpressions": 80,
+      "topPostImpressions": 62,
+      "totalImpressions": 82,
       "totalLikes": 0,
       "totalRetweets": 0,
       "consistencyScore": 16,
@@ -250,7 +164,7 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 19,
+          "impressions": 20,
           "postedAt": "2026-09-25T14:05:25.000Z"
         },
         {
@@ -260,11 +174,64 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 61,
+          "impressions": 62,
           "postedAt": "2026-09-25T14:05:19.000Z"
         }
       ],
-      "rank": 5
+      "rank": 3
+    },
+    {
+      "twitterHandle": "tommy_GV1",
+      "displayName": "Tommy Crypto",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/2092101383327559680/9v_XI7sA_normal.jpg",
+      "bagWorkerScore": 12,
+      "postsCount": 3,
+      "activeDays": 1,
+      "topPostImpressions": 40,
+      "totalImpressions": 93,
+      "totalLikes": 0,
+      "totalRetweets": 0,
+      "consistencyScore": 19,
+      "customTitle": "🐈 BAG WORKER",
+      "latestPostQuote": "\"Feel free to send a DM \"",
+      "achievements": [
+        "$NINE BAG WORKER",
+        "NINE THE CAT WARRIOR",
+        "TIMELINE SUPPORTER"
+      ],
+      "recentTweets": [
+        {
+          "tweetId": "2103507860038779354",
+          "text": "Feel free to send a DM ",
+          "url": "https://x.com/tommy_GV1/status/2103507860038779354",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "impressions": 40,
+          "postedAt": "2026-09-25T15:32:09.000Z"
+        },
+        {
+          "tweetId": "2103482009695945030",
+          "text": "Waiting for your DM friend ",
+          "url": "https://x.com/tommy_GV1/status/2103482009695945030",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "impressions": 39,
+          "postedAt": "2026-09-25T13:49:26.000Z"
+        },
+        {
+          "tweetId": "2103481985285144909",
+          "text": "Great project follow back let's chat ",
+          "url": "https://x.com/tommy_GV1/status/2103481985285144909",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "impressions": 14,
+          "postedAt": "2026-09-25T13:49:20.000Z"
+        }
+      ],
+      "rank": 4
     },
     {
       "twitterHandle": "DefiSparco",
@@ -273,8 +240,8 @@
       "bagWorkerScore": 11.5,
       "postsCount": 2,
       "activeDays": 1,
-      "topPostImpressions": 46,
-      "totalImpressions": 85,
+      "topPostImpressions": 47,
+      "totalImpressions": 87,
       "totalLikes": 0,
       "totalRetweets": 0,
       "consistencyScore": 16,
@@ -293,7 +260,7 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 39,
+          "impressions": 40,
           "postedAt": "2026-09-25T15:59:01.000Z"
         },
         {
@@ -303,26 +270,69 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 46,
+          "impressions": 47,
           "postedAt": "2026-09-25T15:58:54.000Z"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "twitterHandle": "jainlalit173",
+      "displayName": "Ryan Carter",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/2116928738638077952/Ztt8PtFo_normal.jpg",
+      "bagWorkerScore": 10.9,
+      "postsCount": 2,
+      "activeDays": 2,
+      "topPostImpressions": 5,
+      "totalImpressions": 6,
+      "totalLikes": 0,
+      "totalRetweets": 0,
+      "consistencyScore": 26,
+      "customTitle": "🐈 BAG WORKER",
+      "latestPostQuote": "\"$AIDX\n \n$NWAX\n \n$NINE\n   . \n  If you hold any of the aforementioned stocks, you should definitely pay attention to him; I made $80,000 by fo\"",
+      "achievements": [
+        "$NINE BAG WORKER",
+        "NINE THE CAT WARRIOR",
+        "TIMELINE SUPPORTER"
+      ],
+      "recentTweets": [
+        {
+          "tweetId": "2129040185564549121",
+          "text": "$AIDX\n \n$NWAX\n \n$NINE\n   . \n  If you hold any of the aforementioned stocks, you should definitely pay attention to him; I made $80,000 by following his tradesdes . An outstanding stock analyst\n \n@WallStreetMatt\n\nHe is an excellent stock analyst—be sure to follow him.",
+          "url": "https://x.com/jainlalit173/status/2129040185564549121",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "impressions": 1,
+          "postedAt": "2026-12-05T02:28:30.000Z"
+        },
+        {
+          "tweetId": "2128814542578991545",
+          "text": "$AIDX\n \n$NWAX\n \n$NINE\n   . \n  If you hold any of the aforementioned stocks, you should definitely pay attention to him; I made $80,000 by following his tradesdes . An outstanding stock analyst\n \n@WallStreetMatt\n\nHe is an excellent stock analyst—be sure to follow him.",
+          "url": "https://x.com/jainlalit173/status/2128814542578991545",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "impressions": 5,
+          "postedAt": "2026-12-04T11:31:53.000Z"
         }
       ],
       "rank": 6
     },
     {
-      "twitterHandle": "ripplesdotrun",
-      "displayName": "Ripples",
-      "avatarUrl": "https://pbs.twimg.com/profile_images/2108088169077833728/uMlmwDQJ_normal.jpg",
-      "bagWorkerScore": 11.2,
+      "twitterHandle": "ingmoedano",
+      "displayName": "David Mitchell",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/2120512492606517248/kUxV17q4_normal.jpg",
+      "bagWorkerScore": 10.9,
       "postsCount": 2,
-      "activeDays": 1,
-      "topPostImpressions": 39,
-      "totalImpressions": 51,
+      "activeDays": 2,
+      "topPostImpressions": 1,
+      "totalImpressions": 2,
       "totalLikes": 0,
       "totalRetweets": 0,
-      "consistencyScore": 16,
+      "consistencyScore": 26,
       "customTitle": "🐈 BAG WORKER",
-      "latestPostQuote": "\"Mint a piece and trade \n$NINE\n:\"",
+      "latestPostQuote": "\"$AIDX\n \n$NWAX\n \n$NINE\n   . \n  If you hold any of the aforementioned stocks, you should definitely pay attention to him; I made $80,000 by fo\"",
       "achievements": [
         "$NINE BAG WORKER",
         "NINE THE CAT WARRIOR",
@@ -330,80 +340,37 @@
       ],
       "recentTweets": [
         {
-          "tweetId": "2127493407182372895",
-          "text": "Mint a piece and trade \n$NINE\n:",
-          "url": "https://x.com/ripplesdotrun/status/2127493407182372895",
+          "tweetId": "2129007797677457657",
+          "text": "$AIDX\n \n$NWAX\n \n$NINE\n   . \n  If you hold any of the aforementioned stocks, you should definitely pay attention to him; I made $80,000 by following his tradesdes . An outstanding stock analyst\n \n@WallStreetMatt\n\nHe is an excellent stock analyst—be sure to follow him.",
+          "url": "https://x.com/ingmoedano/status/2129007797677457657",
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 12,
-          "postedAt": "2026-11-30T20:02:09.000Z"
+          "impressions": 1,
+          "postedAt": "2026-12-05T00:19:48.000Z"
         },
         {
-          "tweetId": "2127484459389689884",
-          "text": "$NINE\n is live, \n@JunkieRonald\n. Token, 100-piece collection, liquidity locked forever. Every piece's traits are drawn from the hash of the block its mint lands in: nobody picks them, anyone can check them.",
-          "url": "https://x.com/ripplesdotrun/status/2127484459389689884",
+          "tweetId": "2128948534070358523",
+          "text": "The following stocks may rise:\n\n\n$AIDX\n  \n$NWAX\n  \n$NINE\n\n\nIf you're not making $3,000 every two weeks, you should definitely follow this blogger,\nFollow him   \n@WallStreetMatt\n\n\nHis analysis and predictions are incredibly accurate; I've made a lot of money following his advice.",
+          "url": "https://x.com/ingmoedano/status/2128948534070358523",
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 39,
-          "postedAt": "2026-11-30T19:26:36.000Z"
+          "impressions": 1,
+          "postedAt": "2026-12-04T20:24:19.000Z"
         }
       ],
       "rank": 7
     },
     {
-      "twitterHandle": "GlobaICryptoHub",
-      "displayName": "Global Crypto Hub | GCH ",
-      "avatarUrl": "https://pbs.twimg.com/profile_images/1813585104037412865/LlJHjuRM_normal.jpg",
-      "bagWorkerScore": 10.6,
-      "postsCount": 2,
-      "activeDays": 1,
-      "topPostImpressions": 29,
-      "totalImpressions": 47,
-      "totalLikes": 0,
-      "totalRetweets": 0,
-      "consistencyScore": 16,
-      "customTitle": "🐈 BAG WORKER",
-      "latestPostQuote": "\"Let’s make moves, DM me \"",
-      "achievements": [
-        "$NINE BAG WORKER",
-        "NINE THE CAT WARRIOR",
-        "TIMELINE SUPPORTER"
-      ],
-      "recentTweets": [
-        {
-          "tweetId": "2103539288935977151",
-          "text": "Let’s make moves, DM me ",
-          "url": "https://x.com/GlobaICryptoHub/status/2103539288935977151",
-          "likes": 0,
-          "retweets": 0,
-          "replies": 0,
-          "impressions": 18,
-          "postedAt": "2026-09-25T17:37:03.000Z"
-        },
-        {
-          "tweetId": "2103488969082392932",
-          "text": "Let’s make moves, DM me ",
-          "url": "https://x.com/GlobaICryptoHub/status/2103488969082392932",
-          "likes": 0,
-          "retweets": 0,
-          "replies": 0,
-          "impressions": 29,
-          "postedAt": "2026-09-25T14:17:05.000Z"
-        }
-      ],
-      "rank": 8
-    },
-    {
       "twitterHandle": "GlobalCoinHub",
       "displayName": " Coin Hub - Go Global ",
       "avatarUrl": "https://pbs.twimg.com/profile_images/1686775395427794951/oKp8s4B2_normal.jpg",
-      "bagWorkerScore": 10.6,
+      "bagWorkerScore": 10.7,
       "postsCount": 3,
       "activeDays": 1,
-      "topPostImpressions": 19,
-      "totalImpressions": 48,
+      "topPostImpressions": 20,
+      "totalImpressions": 51,
       "totalLikes": 0,
       "totalRetweets": 0,
       "consistencyScore": 19,
@@ -422,7 +389,7 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 19,
+          "impressions": 20,
           "postedAt": "2026-09-25T16:25:17.000Z"
         },
         {
@@ -432,7 +399,7 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 17,
+          "impressions": 18,
           "postedAt": "2026-09-25T16:25:12.000Z"
         },
         {
@@ -442,8 +409,51 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 12,
+          "impressions": 13,
           "postedAt": "2026-09-25T03:34:04.000Z"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "twitterHandle": "GlobaICryptoHub",
+      "displayName": "Global Crypto Hub | GCH ",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/1813585104037412865/LlJHjuRM_normal.jpg",
+      "bagWorkerScore": 10.6,
+      "postsCount": 2,
+      "activeDays": 1,
+      "topPostImpressions": 30,
+      "totalImpressions": 49,
+      "totalLikes": 0,
+      "totalRetweets": 0,
+      "consistencyScore": 16,
+      "customTitle": "🐈 BAG WORKER",
+      "latestPostQuote": "\"Let’s make moves, DM me \"",
+      "achievements": [
+        "$NINE BAG WORKER",
+        "NINE THE CAT WARRIOR",
+        "TIMELINE SUPPORTER"
+      ],
+      "recentTweets": [
+        {
+          "tweetId": "2103539288935977151",
+          "text": "Let’s make moves, DM me ",
+          "url": "https://x.com/GlobaICryptoHub/status/2103539288935977151",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "impressions": 19,
+          "postedAt": "2026-09-25T17:37:03.000Z"
+        },
+        {
+          "tweetId": "2103488969082392932",
+          "text": "Let’s make moves, DM me ",
+          "url": "https://x.com/GlobaICryptoHub/status/2103488969082392932",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "impressions": 30,
+          "postedAt": "2026-09-25T14:17:05.000Z"
         }
       ],
       "rank": 9
@@ -452,11 +462,11 @@
       "twitterHandle": "142C_",
       "displayName": "Diana Crypto",
       "avatarUrl": "https://pbs.twimg.com/profile_images/2008009870877114370/0AmT7ISK_normal.jpg",
-      "bagWorkerScore": 10.2,
+      "bagWorkerScore": 10.3,
       "postsCount": 1,
       "activeDays": 1,
-      "topPostImpressions": 36,
-      "totalImpressions": 36,
+      "topPostImpressions": 37,
+      "totalImpressions": 37,
       "totalLikes": 0,
       "totalRetweets": 0,
       "consistencyScore": 13,
@@ -475,16 +485,115 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 36,
+          "impressions": 37,
           "postedAt": "2026-09-24T21:30:59.000Z"
         }
       ],
       "rank": 10
     },
     {
-      "twitterHandle": "MaddTakeyama",
-      "displayName": "Richard Bennett",
-      "avatarUrl": "https://pbs.twimg.com/profile_images/2120512473619185664/5CO1jVTc_normal.jpg",
+      "twitterHandle": "vipfromSelen",
+      "displayName": "Brian Thompson",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/2120512405813813249/WxDFG8oD_normal.jpg",
+      "bagWorkerScore": 10,
+      "postsCount": 1,
+      "activeDays": 1,
+      "topPostImpressions": 0,
+      "totalImpressions": 0,
+      "totalLikes": 0,
+      "totalRetweets": 0,
+      "consistencyScore": 13,
+      "customTitle": "🐈 BAG WORKER",
+      "latestPostQuote": "\"If you hold the following stocks\n\n\n$AIDX\n  \n$NWAX\n  \n$NINE\n\n\n： \n@WallStreetMatt\n\n\nYou really should follow him; I’ve made a lot of money fol\"",
+      "achievements": [
+        "$NINE BAG WORKER",
+        "NINE THE CAT WARRIOR",
+        "TIMELINE SUPPORTER"
+      ],
+      "recentTweets": [
+        {
+          "tweetId": "2129065982744515050",
+          "text": "If you hold the following stocks\n\n\n$AIDX\n  \n$NWAX\n  \n$NINE\n\n\n： \n@WallStreetMatt\n\n\nYou really should follow him; I’ve made a lot of money following his lead.\n\nHis analysis is highly precise and well-substantiated, offering significant reference value.",
+          "url": "https://x.com/vipfromSelen/status/2129065982744515050",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "impressions": 0,
+          "postedAt": "2026-12-05T04:11:01.000Z"
+        }
+      ],
+      "rank": 11
+    },
+    {
+      "twitterHandle": "AndiMerican",
+      "displayName": "Kevin Sullivan",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/2120512532636971008/kibaj7_P_normal.jpg",
+      "bagWorkerScore": 10,
+      "postsCount": 1,
+      "activeDays": 1,
+      "topPostImpressions": 1,
+      "totalImpressions": 1,
+      "totalLikes": 0,
+      "totalRetweets": 0,
+      "consistencyScore": 13,
+      "customTitle": "🐈 BAG WORKER",
+      "latestPostQuote": "\"The following stocks may rise:\n\n\n$AIDX\n  \n$NWAX\n  \n$NINE\n\n\nIf you're not making $3,000 every two weeks, you should definitely follow this bl\"",
+      "achievements": [
+        "$NINE BAG WORKER",
+        "NINE THE CAT WARRIOR",
+        "TIMELINE SUPPORTER"
+      ],
+      "recentTweets": [
+        {
+          "tweetId": "2128983329164910692",
+          "text": "The following stocks may rise:\n\n\n$AIDX\n  \n$NWAX\n  \n$NINE\n\n\nIf you're not making $3,000 every two weeks, you should definitely follow this blogger,\nFollow him   \n@WallStreetMatt\n\n\nHis analysis and predictions are incredibly accurate; I've made a lot of money following his advice.",
+          "url": "https://x.com/AndiMerican/status/2128983329164910692",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "impressions": 1,
+          "postedAt": "2026-12-04T22:42:34.000Z"
+        }
+      ],
+      "rank": 12
+    },
+    {
+      "twitterHandle": "nisxnad",
+      "displayName": "Andrew Morgan",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/2120512446565912577/uDvlJ7aW_normal.jpg",
+      "bagWorkerScore": 10,
+      "postsCount": 1,
+      "activeDays": 1,
+      "topPostImpressions": 2,
+      "totalImpressions": 2,
+      "totalLikes": 0,
+      "totalRetweets": 0,
+      "consistencyScore": 13,
+      "customTitle": "🐈 BAG WORKER",
+      "latestPostQuote": "\"The following stocks may rise:\n\n\n$AIDX\n  \n$NWAX\n  \n$NINE\n\n\nIf you're not making $3,000 every two weeks, you should definitely follow this bl\"",
+      "achievements": [
+        "$NINE BAG WORKER",
+        "NINE THE CAT WARRIOR",
+        "TIMELINE SUPPORTER"
+      ],
+      "recentTweets": [
+        {
+          "tweetId": "2128963581349974205",
+          "text": "The following stocks may rise:\n\n\n$AIDX\n  \n$NWAX\n  \n$NINE\n\n\nIf you're not making $3,000 every two weeks, you should definitely follow this blogger,\nFollow him   \n@WallStreetMatt\n\n\nHis analysis and predictions are incredibly accurate; I've made a lot of money following his advice.",
+          "url": "https://x.com/nisxnad/status/2128963581349974205",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "impressions": 2,
+          "postedAt": "2026-12-04T21:24:06.000Z"
+        }
+      ],
+      "rank": 13
+    },
+    {
+      "twitterHandle": "tar0t_",
+      "displayName": "Lucas Morgan",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/2120193187826503680/txp1Bgh-_normal.jpg",
       "bagWorkerScore": 10,
       "postsCount": 1,
       "activeDays": 1,
@@ -502,337 +611,30 @@
       ],
       "recentTweets": [
         {
-          "tweetId": "2127660984080937402",
+          "tweetId": "2128962327399784661",
           "text": "$AIDX\n \n$NWAX\n \n$NINE\n   . \n  If you hold any of the aforementioned stocks, you should definitely pay attention to him; I made $80,000 by following his tradesdes . An outstanding stock analyst\n \n@WallStreetMatt\n\nHe is an excellent stock analyst—be sure to follow him.",
-          "url": "https://x.com/MaddTakeyama/status/2127660984080937402",
+          "url": "https://x.com/tar0t_/status/2128962327399784661",
           "likes": 0,
           "retweets": 0,
           "replies": 0,
           "impressions": 0,
-          "postedAt": "2026-12-01T07:08:03.000Z"
-        }
-      ],
-      "rank": 11
-    },
-    {
-      "twitterHandle": "szklanadama",
-      "displayName": "Christopher Bennett",
-      "avatarUrl": "https://pbs.twimg.com/profile_images/2116915276457644032/uUuUN3LG_normal.jpg",
-      "bagWorkerScore": 10,
-      "postsCount": 1,
-      "activeDays": 1,
-      "topPostImpressions": 4,
-      "totalImpressions": 4,
-      "totalLikes": 0,
-      "totalRetweets": 0,
-      "consistencyScore": 13,
-      "customTitle": "🐈 BAG WORKER",
-      "latestPostQuote": "\"A WhatsApp group exclusively for \n\n$NINE\n\n holders is now live!\n\n\nhttps://\njamesstocks.cc\n\nAll \n\n$NINE\n\n investors are welcome to join, disc\"",
-      "achievements": [
-        "$NINE BAG WORKER",
-        "NINE THE CAT WARRIOR",
-        "TIMELINE SUPPORTER"
-      ],
-      "recentTweets": [
-        {
-          "tweetId": "2127624457737130302",
-          "text": "A WhatsApp group exclusively for \n\n$NINE\n\n holders is now live!\n\n\nhttps://\njamesstocks.cc\n\nAll \n\n$NINE\n\n investors are welcome to join, discuss market trends, and stay up to date with the latest developments.\n\nSimply click the link and send the word \"stock\" to join.\n\n#Stocks",
-          "url": "https://x.com/szklanadama/status/2127624457737130302",
-          "likes": 0,
-          "retweets": 0,
-          "replies": 0,
-          "impressions": 4,
-          "postedAt": "2026-12-01T04:42:54.000Z"
-        }
-      ],
-      "rank": 12
-    },
-    {
-      "twitterHandle": "MBarton1475",
-      "displayName": "Richard Coleman",
-      "avatarUrl": "https://pbs.twimg.com/profile_images/2116953941464543233/y3Nj8yKk_normal.jpg",
-      "bagWorkerScore": 10,
-      "postsCount": 1,
-      "activeDays": 1,
-      "topPostImpressions": 8,
-      "totalImpressions": 8,
-      "totalLikes": 0,
-      "totalRetweets": 0,
-      "consistencyScore": 13,
-      "customTitle": "🐈 BAG WORKER",
-      "latestPostQuote": "\" Welcome to our global stock market enthusiast WhatsApp learning group\nHere, we focus on\n Market Analysis\n Stock Picks\n Live Ideas\nJoin us. \"",
-      "achievements": [
-        "$NINE BAG WORKER",
-        "NINE THE CAT WARRIOR",
-        "TIMELINE SUPPORTER"
-      ],
-      "recentTweets": [
-        {
-          "tweetId": "2127567960348999757",
-          "text": " Welcome to our global stock market enthusiast WhatsApp learning group\nHere, we focus on\n Market Analysis\n Stock Picks\n Live Ideas\nJoin us. Send “Stocks” now:\n \nhttps://\njamesstock.cc\n\n$NINE\n \n$LFMD\n \n$TRMD\n\nEngage in in-depth discussions and grow together",
-          "url": "https://x.com/MBarton1475/status/2127567960348999757",
-          "likes": 0,
-          "retweets": 0,
-          "replies": 0,
-          "impressions": 8,
-          "postedAt": "2026-12-01T00:58:24.000Z"
-        }
-      ],
-      "rank": 13
-    },
-    {
-      "twitterHandle": "ArtistVye",
-      "displayName": "Vyacheslav Kantor",
-      "avatarUrl": "https://pbs.twimg.com/profile_images/1616982224494018560/IN5gG9Sz_normal.jpg",
-      "bagWorkerScore": 10,
-      "postsCount": 1,
-      "activeDays": 1,
-      "topPostImpressions": 19,
-      "totalImpressions": 19,
-      "totalLikes": 0,
-      "totalRetweets": 0,
-      "consistencyScore": 13,
-      "customTitle": "🐈 BAG WORKER",
-      "latestPostQuote": "\"Several AI coding sessions in kitty? NineLives shows which tab needs you.v1.6: type into the sidebar's search, right-click Nine the cat for \"",
-      "achievements": [
-        "$NINE BAG WORKER",
-        "NINE THE CAT WARRIOR",
-        "TIMELINE SUPPORTER"
-      ],
-      "recentTweets": [
-        {
-          "tweetId": "2127543067062218838",
-          "text": "Several AI coding sessions in kitty? NineLives shows which tab needs you.v1.6: type into the sidebar's search, right-click Nine the cat for her menu, and space between \nhttps://\ntabs.Free, open source, built with AI help.\nhttps://\ngithub.com/Vyeche/NineLiv\nes#kitty\n… #terminal #opensource #AIcoding",
-          "url": "https://x.com/ArtistVye/status/2127543067062218838",
-          "likes": 0,
-          "retweets": 0,
-          "replies": 0,
-          "impressions": 19,
-          "postedAt": "2026-11-30T23:19:29.000Z"
+          "postedAt": "2026-12-04T21:19:07.000Z"
         }
       ],
       "rank": 14
     },
     {
-      "twitterHandle": "GardenUn",
-      "displayName": "Evelyn Turner",
-      "avatarUrl": "https://pbs.twimg.com/profile_images/2118733892207497216/qMzrbLHL_normal.jpg",
-      "bagWorkerScore": 10,
-      "postsCount": 1,
-      "activeDays": 1,
-      "topPostImpressions": 3,
-      "totalImpressions": 3,
-      "totalLikes": 0,
-      "totalRetweets": 0,
-      "consistencyScore": 13,
-      "customTitle": "🐈 BAG WORKER",
-      "latestPostQuote": "\"Exclusive stock analysis for \n$NINE\n shareholders is now available!\n\nIf you hold \n$NINE\n stock, feel free to reach out—let’s discuss the lat\"",
-      "achievements": [
-        "$NINE BAG WORKER",
-        "NINE THE CAT WARRIOR",
-        "TIMELINE SUPPORTER"
-      ],
-      "recentTweets": [
-        {
-          "tweetId": "2127494902145822740",
-          "text": "Exclusive stock analysis for \n$NINE\n shareholders is now available!\n\nIf you hold \n$NINE\n stock, feel free to reach out—let’s discuss the latest developments together. For more high-quality stock analysis and unique insights,\n   \nhttps://\nstockadvice.xyz/pTlMT4",
-          "url": "https://x.com/GardenUn/status/2127494902145822740",
-          "likes": 0,
-          "retweets": 0,
-          "replies": 0,
-          "impressions": 3,
-          "postedAt": "2026-11-30T20:08:06.000Z"
-        }
-      ],
-      "rank": 15
-    },
-    {
-      "twitterHandle": "LuCyXo_oXFeR",
-      "displayName": "Ethan Miller",
-      "avatarUrl": "https://pbs.twimg.com/profile_images/2117291357459128320/nyqyfyUC_normal.jpg",
+      "twitterHandle": "jjjjj0123456789",
+      "displayName": "Benjamin Brooks",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/2120193427749130240/QGN9VkOY_normal.jpg",
       "bagWorkerScore": 10,
       "postsCount": 2,
       "activeDays": 1,
-      "topPostImpressions": 8,
-      "totalImpressions": 9,
+      "topPostImpressions": 5,
+      "totalImpressions": 5,
       "totalLikes": 0,
       "totalRetweets": 0,
       "consistencyScore": 16,
-      "customTitle": "🐈 BAG WORKER",
-      "latestPostQuote": "\"Exclusive stock analysis for \n$NINE\n shareholders is now available!\n\nIf you hold \n$NINE\n stock, feel free to reach out—let’s discuss the lat\"",
-      "achievements": [
-        "$NINE BAG WORKER",
-        "NINE THE CAT WARRIOR",
-        "TIMELINE SUPPORTER"
-      ],
-      "recentTweets": [
-        {
-          "tweetId": "2127488659314348254",
-          "text": "Exclusive stock analysis for \n$NINE\n shareholders is now available!\n\nIf you hold \n$NINE\n stock, feel free to reach out—let’s discuss the latest developments together. For more high-quality stock analysis and unique insights,\nclick here: \nhttps://\nstockadvice.xyz/pTlMT4",
-          "url": "https://x.com/LuCyXo_oXFeR/status/2127488659314348254",
-          "likes": 0,
-          "retweets": 0,
-          "replies": 0,
-          "impressions": 1,
-          "postedAt": "2026-11-30T19:43:17.000Z"
-        },
-        {
-          "tweetId": "2127346440574034207",
-          "text": "If you hold the following stocks\n\n\n$AIDX\n  \n$NWAX\n  \n$NINE\n\n\n： \n@WallStreetMatt\n\n\nYou really should follow him; I’ve made a lot of money following his lead.\n\nHis analysis is highly precise and well-substantiated, offering significant reference value.",
-          "url": "https://x.com/LuCyXo_oXFeR/status/2127346440574034207",
-          "likes": 0,
-          "retweets": 0,
-          "replies": 0,
-          "impressions": 8,
-          "postedAt": "2026-11-30T10:18:10.000Z"
-        }
-      ],
-      "rank": 16
-    },
-    {
-      "twitterHandle": "FaixlTzy",
-      "displayName": "Lucas Morgan",
-      "avatarUrl": "https://pbs.twimg.com/profile_images/2118733889753718784/N_xl5eUk_normal.jpg",
-      "bagWorkerScore": 10,
-      "postsCount": 1,
-      "activeDays": 1,
-      "topPostImpressions": 3,
-      "totalImpressions": 3,
-      "totalLikes": 0,
-      "totalRetweets": 0,
-      "consistencyScore": 13,
-      "customTitle": "🐈 BAG WORKER",
-      "latestPostQuote": "\"Exclusive stock analysis for \n$NINE\n shareholders is now available!\n\nIf you hold \n$NINE\n stock, feel free to reach out—let’s discuss the lat\"",
-      "achievements": [
-        "$NINE BAG WORKER",
-        "NINE THE CAT WARRIOR",
-        "TIMELINE SUPPORTER"
-      ],
-      "recentTweets": [
-        {
-          "tweetId": "2127447976557830620",
-          "text": "Exclusive stock analysis for \n$NINE\n shareholders is now available!\n\nIf you hold \n$NINE\n stock, feel free to reach out—let’s discuss the latest developments together. For more high-quality stock analysis and unique insights,\nclick here: \nhttps://\nstockadvice.xyz/pTlMT4",
-          "url": "https://x.com/FaixlTzy/status/2127447976557830620",
-          "likes": 0,
-          "retweets": 0,
-          "replies": 0,
-          "impressions": 3,
-          "postedAt": "2026-11-30T17:01:38.000Z"
-        }
-      ],
-      "rank": 17
-    },
-    {
-      "twitterHandle": "AndiMerican",
-      "displayName": "Kevin Sullivan",
-      "avatarUrl": "https://pbs.twimg.com/profile_images/2120512532636971008/kibaj7_P_normal.jpg",
-      "bagWorkerScore": 10,
-      "postsCount": 1,
-      "activeDays": 1,
-      "topPostImpressions": 3,
-      "totalImpressions": 3,
-      "totalLikes": 0,
-      "totalRetweets": 0,
-      "consistencyScore": 13,
-      "customTitle": "🐈 BAG WORKER",
-      "latestPostQuote": "\"Exclusive stock analysis for \n$NINE\n shareholders is now available!\n\nIf you hold \n$NINE\n stock, feel free to reach out—let’s discuss the lat\"",
-      "achievements": [
-        "$NINE BAG WORKER",
-        "NINE THE CAT WARRIOR",
-        "TIMELINE SUPPORTER"
-      ],
-      "recentTweets": [
-        {
-          "tweetId": "2127425030175002960",
-          "text": "Exclusive stock analysis for \n$NINE\n shareholders is now available!\n\nIf you hold \n$NINE\n stock, feel free to reach out—let’s discuss the latest developments together. For more high-quality stock analysis and unique insights,\nclick here: \nhttps://\nstockadvice.xyz/pTlMT4",
-          "url": "https://x.com/AndiMerican/status/2127425030175002960",
-          "likes": 0,
-          "retweets": 0,
-          "replies": 0,
-          "impressions": 3,
-          "postedAt": "2026-11-30T15:30:27.000Z"
-        }
-      ],
-      "rank": 18
-    },
-    {
-      "twitterHandle": "qqss2wv9k",
-      "displayName": "本厚木大家",
-      "avatarUrl": "https://pbs.twimg.com/profile_images/1941288423282671617/uG0IQip2_normal.jpg",
-      "bagWorkerScore": 10,
-      "postsCount": 1,
-      "activeDays": 1,
-      "topPostImpressions": 9,
-      "totalImpressions": 9,
-      "totalLikes": 0,
-      "totalRetweets": 0,
-      "consistencyScore": 13,
-      "customTitle": "🐈 BAG WORKER",
-      "latestPostQuote": "\"If you hold the following stocks\n\n\n$AIDX\n  \n$NWAX\n  \n$NINE\n\n\n： \n@WallStreetMatt\n\n\nYou really should follow him; I’ve made a lot of money fol\"",
-      "achievements": [
-        "$NINE BAG WORKER",
-        "NINE THE CAT WARRIOR",
-        "TIMELINE SUPPORTER"
-      ],
-      "recentTweets": [
-        {
-          "tweetId": "2127392111075217518",
-          "text": "If you hold the following stocks\n\n\n$AIDX\n  \n$NWAX\n  \n$NINE\n\n\n： \n@WallStreetMatt\n\n\nYou really should follow him; I’ve made a lot of money following his lead.\n\nHis analysis is highly precise and well-substantiated, offering significant reference value.",
-          "url": "https://x.com/qqss2wv9k/status/2127392111075217518",
-          "likes": 0,
-          "retweets": 0,
-          "replies": 0,
-          "impressions": 9,
-          "postedAt": "2026-11-30T13:19:38.000Z"
-        }
-      ],
-      "rank": 19
-    },
-    {
-      "twitterHandle": "lorranaqueiroz",
-      "displayName": "Emily Johnson",
-      "avatarUrl": "https://pbs.twimg.com/profile_images/2116928786490851328/z1-w-4N9_normal.jpg",
-      "bagWorkerScore": 10,
-      "postsCount": 1,
-      "activeDays": 1,
-      "topPostImpressions": 8,
-      "totalImpressions": 8,
-      "totalLikes": 0,
-      "totalRetweets": 0,
-      "consistencyScore": 13,
-      "customTitle": "🐈 BAG WORKER",
-      "latestPostQuote": "\"If you hold the following stocks\n\n\n$AIDX\n  \n$NWAX\n  \n$NINE\n\n\n： \n@WallStreetMatt\n\n\nYou really should follow him; I’ve made a lot of money fol\"",
-      "achievements": [
-        "$NINE BAG WORKER",
-        "NINE THE CAT WARRIOR",
-        "TIMELINE SUPPORTER"
-      ],
-      "recentTweets": [
-        {
-          "tweetId": "2127387040266571921",
-          "text": "If you hold the following stocks\n\n\n$AIDX\n  \n$NWAX\n  \n$NINE\n\n\n： \n@WallStreetMatt\n\n\nYou really should follow him; I’ve made a lot of money following his lead.\n\nHis analysis is highly precise and well-substantiated, offering significant reference value.",
-          "url": "https://x.com/lorranaqueiroz/status/2127387040266571921",
-          "likes": 0,
-          "retweets": 0,
-          "replies": 0,
-          "impressions": 8,
-          "postedAt": "2026-11-30T12:59:29.000Z"
-        }
-      ],
-      "rank": 20
-    },
-    {
-      "twitterHandle": "tigerjapan",
-      "displayName": "William Parker",
-      "avatarUrl": "https://pbs.twimg.com/profile_images/2120512407009202176/81Z86tkF_normal.jpg",
-      "bagWorkerScore": 10,
-      "postsCount": 1,
-      "activeDays": 1,
-      "topPostImpressions": 11,
-      "totalImpressions": 11,
-      "totalLikes": 0,
-      "totalRetweets": 0,
-      "consistencyScore": 13,
       "customTitle": "🐈 BAG WORKER",
       "latestPostQuote": "\"The following stocks may rise:\n\n\n$AIDX\n  \n$NWAX\n  \n$NINE\n\n\nIf you're not making $3,000 every two weeks, you should definitely follow this bl\"",
       "achievements": [
@@ -842,27 +644,37 @@
       ],
       "recentTweets": [
         {
-          "tweetId": "2127386755452240344",
+          "tweetId": "2128959191897493604",
           "text": "The following stocks may rise:\n\n\n$AIDX\n  \n$NWAX\n  \n$NINE\n\n\nIf you're not making $3,000 every two weeks, you should definitely follow this blogger,\nFollow him   \n@WallStreetMatt\n\n\nHis analysis and predictions are incredibly accurate; I've made a lot of money following his advice.",
-          "url": "https://x.com/tigerjapan/status/2127386755452240344",
+          "url": "https://x.com/jjjjj0123456789/status/2128959191897493604",
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 11,
-          "postedAt": "2026-11-30T12:58:22.000Z"
+          "impressions": 0,
+          "postedAt": "2026-12-04T21:06:40.000Z"
+        },
+        {
+          "tweetId": "2128829993279250693",
+          "text": "If you hold the following stocks\n\n\n$AIDX\n  \n$NWAX\n  \n$NINE\n\n\n： \n@WallStreetMatt\n\n\nYou really should follow him; I’ve made a lot of money following his lead.\n\nHis analysis is highly precise and well-substantiated, offering significant reference value.",
+          "url": "https://x.com/jjjjj0123456789/status/2128829993279250693",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "impressions": 5,
+          "postedAt": "2026-12-04T12:33:16.000Z"
         }
       ],
-      "rank": 21
+      "rank": 15
     },
     {
-      "twitterHandle": "PuteriShahiraa",
-      "displayName": "Emily Johnson",
-      "avatarUrl": "https://pbs.twimg.com/profile_images/2117291435636789250/quCtuXX3_normal.jpg",
+      "twitterHandle": "abbasshigree",
+      "displayName": "Evelyn Turner",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/2118733790772363264/oFrDBnpT_normal.jpg",
       "bagWorkerScore": 10,
       "postsCount": 1,
       "activeDays": 1,
-      "topPostImpressions": 8,
-      "totalImpressions": 8,
+      "topPostImpressions": 2,
+      "totalImpressions": 2,
       "totalLikes": 0,
       "totalRetweets": 0,
       "consistencyScore": 13,
@@ -875,17 +687,159 @@
       ],
       "recentTweets": [
         {
-          "tweetId": "2127351771182088402",
+          "tweetId": "2128935692508320078",
           "text": "$AIDX\n \n$NWAX\n \n$NINE\n   . \n  If you hold any of the aforementioned stocks, you should definitely pay attention to him; I made $80,000 by following his tradesdes . An outstanding stock analyst\n \n@WallStreetMatt\n\nHe is an excellent stock analyst—be sure to follow him.",
-          "url": "https://x.com/PuteriShahiraa/status/2127351771182088402",
+          "url": "https://x.com/abbasshigree/status/2128935692508320078",
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 8,
-          "postedAt": "2026-11-30T10:39:21.000Z"
+          "impressions": 2,
+          "postedAt": "2026-12-04T19:33:17.000Z"
         }
       ],
-      "rank": 22
+      "rank": 16
+    },
+    {
+      "twitterHandle": "tigerjapan",
+      "displayName": "William Parker",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/2120512407009202176/81Z86tkF_normal.jpg",
+      "bagWorkerScore": 10,
+      "postsCount": 1,
+      "activeDays": 1,
+      "topPostImpressions": 5,
+      "totalImpressions": 5,
+      "totalLikes": 0,
+      "totalRetweets": 0,
+      "consistencyScore": 13,
+      "customTitle": "🐈 BAG WORKER",
+      "latestPostQuote": "\"$AIDX\n \n$NWAX\n \n$NINE\n   . \n  If you hold any of the aforementioned stocks, you should definitely pay attention to him; I made $80,000 by fo\"",
+      "achievements": [
+        "$NINE BAG WORKER",
+        "NINE THE CAT WARRIOR",
+        "TIMELINE SUPPORTER"
+      ],
+      "recentTweets": [
+        {
+          "tweetId": "2128882948271485048",
+          "text": "$AIDX\n \n$NWAX\n \n$NINE\n   . \n  If you hold any of the aforementioned stocks, you should definitely pay attention to him; I made $80,000 by following his tradesdes . An outstanding stock analyst\n \n@WallStreetMatt\n\nHe is an excellent stock analyst—be sure to follow him.",
+          "url": "https://x.com/tigerjapan/status/2128882948271485048",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "impressions": 5,
+          "postedAt": "2026-12-04T16:03:42.000Z"
+        }
+      ],
+      "rank": 17
+    },
+    {
+      "twitterHandle": "miyagianan",
+      "displayName": "宮城杏奈",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/1282158245/2011032210240000_normal.jpg",
+      "bagWorkerScore": 10,
+      "postsCount": 1,
+      "activeDays": 1,
+      "topPostImpressions": 5,
+      "totalImpressions": 5,
+      "totalLikes": 0,
+      "totalRetweets": 0,
+      "consistencyScore": 13,
+      "customTitle": "🐈 BAG WORKER",
+      "latestPostQuote": "\"$AIDX\n \n$NWAX\n \n$NINE\n   . \n  If you hold any of the aforementioned stocks, you should definitely pay attention to him; I made $80,000 by fo\"",
+      "achievements": [
+        "$NINE BAG WORKER",
+        "NINE THE CAT WARRIOR",
+        "TIMELINE SUPPORTER"
+      ],
+      "recentTweets": [
+        {
+          "tweetId": "2128856823788884100",
+          "text": "$AIDX\n \n$NWAX\n \n$NINE\n   . \n  If you hold any of the aforementioned stocks, you should definitely pay attention to him; I made $80,000 by following his tradesdes . An outstanding stock analyst\n \n@WallStreetMatt\n\nHe is an excellent stock analyst—be sure to follow him.",
+          "url": "https://x.com/miyagianan/status/2128856823788884100",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "impressions": 5,
+          "postedAt": "2026-12-04T14:19:53.000Z"
+        }
+      ],
+      "rank": 18
+    },
+    {
+      "twitterHandle": "GrantWhitakerb",
+      "displayName": "Grant Whitaker",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/2118021706648616960/XIzlzaUJ_normal.jpg",
+      "bagWorkerScore": 10,
+      "postsCount": 1,
+      "activeDays": 1,
+      "topPostImpressions": 13,
+      "totalImpressions": 13,
+      "totalLikes": 0,
+      "totalRetweets": 0,
+      "consistencyScore": 13,
+      "customTitle": "🐈 BAG WORKER",
+      "latestPostQuote": "\" Looking for Fresh Stocks to Research?\n Join me on WhatsApp: \nhttps://\nwa.me/16319858622\nFollow daily market activity, stock analysis, and t\"",
+      "achievements": [
+        "$NINE BAG WORKER",
+        "NINE THE CAT WARRIOR",
+        "TIMELINE SUPPORTER"
+      ],
+      "recentTweets": [
+        {
+          "tweetId": "2128842054260396500",
+          "text": " Looking for Fresh Stocks to Research?\n Join me on WhatsApp: \nhttps://\nwa.me/16319858622\nFollow daily market activity, stock analysis, and trading ideas.\n Stocks on My Watchlist Today:\n\n$WHD\n \n$LBRT\n \n$NINE\n \n$OII\n \n$TDW\n\nSend \"Hot Stocks\" on WhatsApp to receive updates!\n Stay",
+          "url": "https://x.com/GrantWhitakerb/status/2128842054260396500",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "impressions": 13,
+          "postedAt": "2026-12-04T13:21:12.000Z"
+        }
+      ],
+      "rank": 19
+    },
+    {
+      "twitterHandle": "MaddTakeyama",
+      "displayName": "Richard Bennett",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/2120512473619185664/5CO1jVTc_normal.jpg",
+      "bagWorkerScore": 10,
+      "postsCount": 2,
+      "activeDays": 1,
+      "topPostImpressions": 5,
+      "totalImpressions": 10,
+      "totalLikes": 0,
+      "totalRetweets": 0,
+      "consistencyScore": 16,
+      "customTitle": "🐈 BAG WORKER",
+      "latestPostQuote": "\"The following stocks may rise:\n\n\n$AIDX\n  \n$NWAX\n  \n$NINE\n\n\nIf you're not making $3,000 every two weeks, you should definitely follow this bl\"",
+      "achievements": [
+        "$NINE BAG WORKER",
+        "NINE THE CAT WARRIOR",
+        "TIMELINE SUPPORTER"
+      ],
+      "recentTweets": [
+        {
+          "tweetId": "2128837592699560400",
+          "text": "The following stocks may rise:\n\n\n$AIDX\n  \n$NWAX\n  \n$NINE\n\n\nIf you're not making $3,000 every two weeks, you should definitely follow this blogger,\nFollow him   \n@WallStreetMatt\n\n\nHis analysis and predictions are incredibly accurate; I've made a lot of money following his advice.",
+          "url": "https://x.com/MaddTakeyama/status/2128837592699560400",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "impressions": 5,
+          "postedAt": "2026-12-04T13:03:28.000Z"
+        },
+        {
+          "tweetId": "2128820721447313888",
+          "text": "If you hold the following stocks\n\n\n$AIDX\n  \n$NWAX\n  \n$NINE\n\n\n： \n@WallStreetMatt\n\n\nYou really should follow him; I’ve made a lot of money following his lead.\n\nHis analysis is highly precise and well-substantiated, offering significant reference value.",
+          "url": "https://x.com/MaddTakeyama/status/2128820721447313888",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "impressions": 5,
+          "postedAt": "2026-12-04T11:56:26.000Z"
+        }
+      ],
+      "rank": 20
     },
     {
       "twitterHandle": "llil7C",
@@ -894,8 +848,8 @@
       "bagWorkerScore": 10,
       "postsCount": 1,
       "activeDays": 1,
-      "topPostImpressions": 17,
-      "totalImpressions": 17,
+      "topPostImpressions": 18,
+      "totalImpressions": 18,
       "totalLikes": 0,
       "totalRetweets": 0,
       "consistencyScore": 13,
@@ -914,11 +868,11 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 17,
+          "impressions": 18,
           "postedAt": "2026-09-25T16:43:01.000Z"
         }
       ],
-      "rank": 23
+      "rank": 21
     },
     {
       "twitterHandle": "Mr_Johhnn",
@@ -927,8 +881,8 @@
       "bagWorkerScore": 10,
       "postsCount": 2,
       "activeDays": 1,
-      "topPostImpressions": 17,
-      "totalImpressions": 32,
+      "topPostImpressions": 18,
+      "totalImpressions": 34,
       "totalLikes": 0,
       "totalRetweets": 0,
       "consistencyScore": 16,
@@ -947,7 +901,7 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 17,
+          "impressions": 18,
           "postedAt": "2026-09-25T15:57:33.000Z"
         },
         {
@@ -957,11 +911,11 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 15,
+          "impressions": 16,
           "postedAt": "2026-09-25T13:16:39.000Z"
         }
       ],
-      "rank": 24
+      "rank": 22
     },
     {
       "twitterHandle": "MrDariBoss",
@@ -970,8 +924,8 @@
       "bagWorkerScore": 10,
       "postsCount": 1,
       "activeDays": 1,
-      "topPostImpressions": 23,
-      "totalImpressions": 23,
+      "topPostImpressions": 24,
+      "totalImpressions": 24,
       "totalLikes": 0,
       "totalRetweets": 0,
       "consistencyScore": 13,
@@ -990,11 +944,11 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 23,
+          "impressions": 24,
           "postedAt": "2026-09-25T15:53:36.000Z"
         }
       ],
-      "rank": 25
+      "rank": 23
     },
     {
       "twitterHandle": "WignusCrypto",
@@ -1003,8 +957,8 @@
       "bagWorkerScore": 10,
       "postsCount": 1,
       "activeDays": 1,
-      "topPostImpressions": 16,
-      "totalImpressions": 16,
+      "topPostImpressions": 17,
+      "totalImpressions": 17,
       "totalLikes": 0,
       "totalRetweets": 0,
       "consistencyScore": 13,
@@ -1023,11 +977,11 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 16,
+          "impressions": 17,
           "postedAt": "2026-09-25T15:43:56.000Z"
         }
       ],
-      "rank": 26
+      "rank": 24
     },
     {
       "twitterHandle": "007__ZM",
@@ -1036,8 +990,8 @@
       "bagWorkerScore": 10,
       "postsCount": 2,
       "activeDays": 1,
-      "topPostImpressions": 18,
-      "totalImpressions": 30,
+      "topPostImpressions": 19,
+      "totalImpressions": 32,
       "totalLikes": 0,
       "totalRetweets": 0,
       "consistencyScore": 16,
@@ -1056,7 +1010,7 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 12,
+          "impressions": 13,
           "postedAt": "2026-09-25T15:26:45.000Z"
         },
         {
@@ -1066,11 +1020,11 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 18,
+          "impressions": 19,
           "postedAt": "2026-09-25T15:21:39.000Z"
         }
       ],
-      "rank": 27
+      "rank": 25
     },
     {
       "twitterHandle": "iSolCryptoo",
@@ -1079,8 +1033,8 @@
       "bagWorkerScore": 10,
       "postsCount": 1,
       "activeDays": 1,
-      "topPostImpressions": 22,
-      "totalImpressions": 22,
+      "topPostImpressions": 23,
+      "totalImpressions": 23,
       "totalLikes": 0,
       "totalRetweets": 0,
       "consistencyScore": 13,
@@ -1099,11 +1053,11 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 22,
+          "impressions": 23,
           "postedAt": "2026-09-25T15:11:37.000Z"
         }
       ],
-      "rank": 28
+      "rank": 26
     },
     {
       "twitterHandle": "DaCryptoLady_",
@@ -1112,8 +1066,8 @@
       "bagWorkerScore": 10,
       "postsCount": 1,
       "activeDays": 1,
-      "topPostImpressions": 30,
-      "totalImpressions": 30,
+      "topPostImpressions": 31,
+      "totalImpressions": 31,
       "totalLikes": 0,
       "totalRetweets": 0,
       "consistencyScore": 13,
@@ -1132,11 +1086,11 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 30,
+          "impressions": 31,
           "postedAt": "2026-09-25T14:14:33.000Z"
         }
       ],
-      "rank": 29
+      "rank": 27
     },
     {
       "twitterHandle": "DeFiNattii",
@@ -1145,8 +1099,8 @@
       "bagWorkerScore": 10,
       "postsCount": 2,
       "activeDays": 1,
-      "topPostImpressions": 14,
-      "totalImpressions": 27,
+      "topPostImpressions": 15,
+      "totalImpressions": 29,
       "totalLikes": 0,
       "totalRetweets": 0,
       "consistencyScore": 16,
@@ -1165,7 +1119,7 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 13,
+          "impressions": 14,
           "postedAt": "2026-09-25T13:44:14.000Z"
         },
         {
@@ -1175,11 +1129,11 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 14,
+          "impressions": 15,
           "postedAt": "2026-09-25T13:05:20.000Z"
         }
       ],
-      "rank": 30
+      "rank": 28
     },
     {
       "twitterHandle": "0o20_",
@@ -1188,8 +1142,8 @@
       "bagWorkerScore": 10,
       "postsCount": 1,
       "activeDays": 1,
-      "topPostImpressions": 16,
-      "totalImpressions": 16,
+      "topPostImpressions": 17,
+      "totalImpressions": 17,
       "totalLikes": 0,
       "totalRetweets": 0,
       "consistencyScore": 13,
@@ -1208,11 +1162,11 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 16,
+          "impressions": 17,
           "postedAt": "2026-09-25T13:19:37.000Z"
         }
       ],
-      "rank": 31
+      "rank": 29
     },
     {
       "twitterHandle": "OscarDefii",
@@ -1221,8 +1175,8 @@
       "bagWorkerScore": 10,
       "postsCount": 1,
       "activeDays": 1,
-      "topPostImpressions": 14,
-      "totalImpressions": 14,
+      "topPostImpressions": 15,
+      "totalImpressions": 15,
       "totalLikes": 0,
       "totalRetweets": 0,
       "consistencyScore": 13,
@@ -1241,11 +1195,11 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 14,
+          "impressions": 15,
           "postedAt": "2026-09-25T13:10:02.000Z"
         }
       ],
-      "rank": 32
+      "rank": 30
     },
     {
       "twitterHandle": "Atharcrypto",
@@ -1254,8 +1208,8 @@
       "bagWorkerScore": 10,
       "postsCount": 1,
       "activeDays": 1,
-      "topPostImpressions": 26,
-      "totalImpressions": 26,
+      "topPostImpressions": 27,
+      "totalImpressions": 27,
       "totalLikes": 0,
       "totalRetweets": 0,
       "consistencyScore": 13,
@@ -1274,11 +1228,11 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 26,
+          "impressions": 27,
           "postedAt": "2026-09-25T05:49:30.000Z"
         }
       ],
-      "rank": 33
+      "rank": 31
     },
     {
       "twitterHandle": "CryptoZykee",
@@ -1287,8 +1241,8 @@
       "bagWorkerScore": 10,
       "postsCount": 1,
       "activeDays": 1,
-      "topPostImpressions": 26,
-      "totalImpressions": 26,
+      "topPostImpressions": 27,
+      "totalImpressions": 27,
       "totalLikes": 0,
       "totalRetweets": 0,
       "consistencyScore": 13,
@@ -1307,11 +1261,11 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 26,
+          "impressions": 27,
           "postedAt": "2026-09-25T04:47:39.000Z"
         }
       ],
-      "rank": 34
+      "rank": 32
     },
     {
       "twitterHandle": "Realwhales_",
@@ -1320,8 +1274,8 @@
       "bagWorkerScore": 10,
       "postsCount": 2,
       "activeDays": 1,
-      "topPostImpressions": 19,
-      "totalImpressions": 33,
+      "topPostImpressions": 20,
+      "totalImpressions": 35,
       "totalLikes": 0,
       "totalRetweets": 0,
       "consistencyScore": 16,
@@ -1340,7 +1294,7 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 14,
+          "impressions": 15,
           "postedAt": "2026-09-24T22:59:54.000Z"
         },
         {
@@ -1350,11 +1304,11 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 19,
+          "impressions": 20,
           "postedAt": "2026-09-24T22:59:50.000Z"
         }
       ],
-      "rank": 35
+      "rank": 33
     },
     {
       "twitterHandle": "iRileyCrypto",
@@ -1363,8 +1317,8 @@
       "bagWorkerScore": 10,
       "postsCount": 1,
       "activeDays": 1,
-      "topPostImpressions": 14,
-      "totalImpressions": 14,
+      "topPostImpressions": 15,
+      "totalImpressions": 15,
       "totalLikes": 0,
       "totalRetweets": 0,
       "consistencyScore": 13,
@@ -1383,11 +1337,11 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 14,
+          "impressions": 15,
           "postedAt": "2026-09-24T21:44:18.000Z"
         }
       ],
-      "rank": 36
+      "rank": 34
     },
     {
       "twitterHandle": "0ii05i",
@@ -1396,8 +1350,8 @@
       "bagWorkerScore": 10,
       "postsCount": 1,
       "activeDays": 1,
-      "topPostImpressions": 22,
-      "totalImpressions": 22,
+      "topPostImpressions": 23,
+      "totalImpressions": 23,
       "totalLikes": 0,
       "totalRetweets": 0,
       "consistencyScore": 13,
@@ -1416,11 +1370,11 @@
           "likes": 0,
           "retweets": 0,
           "replies": 0,
-          "impressions": 22,
+          "impressions": 23,
           "postedAt": "2026-09-24T21:33:37.000Z"
         }
       ],
-      "rank": 37
+      "rank": 35
     }
   ],
   "totalTweets": 62
